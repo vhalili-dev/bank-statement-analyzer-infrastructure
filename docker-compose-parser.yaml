@@ -1,0 +1,9 @@
+services:
+  pdftocsv:
+    build:
+      context: .
+      dockerfile: DockerFile
+    environment:
+      - SERVER_PORT=8082
+    ports:
+      - 8082:8082
